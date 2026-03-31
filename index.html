@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Project 90</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="description" content="Project 90: Personal Productivity Tracker">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>Project 90</h1>
+                <p id="day-counter">Day <span id="current-day">1</span> of 90</p>
+            </div>
+            <div class="progress-ring-container">
+                <svg class="progress-ring" width="60" height="60">
+                    <circle class="progress-ring__circle-bg" stroke="#334155" stroke-width="4" fill="transparent" r="26" cx="30" cy="30" />
+                    <circle class="progress-ring__circle" stroke="#10b981" stroke-width="4" fill="transparent" r="26" cx="30" cy="30" />
+                </svg>
+                <div class="progress-text">
+                    <span id="score">0</span>/8
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="tasks-section">
+                <h2>Today's Check-in</h2>
+                <div id="tasks-container" class="tasks-list">
+                    <!-- Tasks injected by app.js -->
+                </div>
+            </section>
+
+            <section class="tracker-section">
+                <div class="tracker-header">
+                    <h2>90-Day Journey</h2>
+                    <div class="legend">
+                        <span class="legend-item"><div class="box green"></div> Pass</span>
+                        <span class="legend-item"><div class="box red"></div> Fail</span>
+                    </div>
+                </div>
+                <div id="tracker-grid" class="tracker-grid">
+                    <!-- 90 squares injected by app.js -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
